@@ -3,54 +3,54 @@
 # CDN Url: https://gcore.jsdelivr.net/gh/shidahuilang/hosts@main/hosts
 # CDN Url: https://gcore.jsdelivr.net/gh/shidahuilang/hosts@main/hosts
 # DNS Servers: Aliyun Computing Co. Ltd
-# Update at: 2026-12-26 01:08:22
+# Update at: 2026-12-29 04:41:14
 # GitHub Hosts Start
 185.199.109.215 github.githubassets.com
-140.82.112.21   central.github.com
+140.82.114.22   central.github.com
 185.199.110.133 desktop.githubusercontent.com
 185.199.111.133 camo.githubusercontent.com
-185.199.108.133 github.map.fastly.net
+185.199.110.133 github.map.fastly.net
 151.101.41.194  github.global.ssl.fastly.net
-140.82.114.3    gist.github.com
-185.199.110.153 github.io
-140.82.113.4    github.com
+140.82.114.4    gist.github.com
+185.199.109.153 github.io
+140.82.114.4    github.com
 140.82.113.5    api.github.com
-185.199.109.133 raw.githubusercontent.com
-185.199.110.133 user-images.githubusercontent.com
+185.199.111.133 raw.githubusercontent.com
+185.199.111.133 user-images.githubusercontent.com
 185.199.111.133 favicons.githubusercontent.com
 185.199.110.133 avatars5.githubusercontent.com
-185.199.110.133 avatars4.githubusercontent.com
-185.199.110.133 avatars3.githubusercontent.com
-185.199.111.133 avatars2.githubusercontent.com
-185.199.110.133 avatars1.githubusercontent.com
-185.199.108.133 avatars0.githubusercontent.com
-185.199.111.133 avatars.githubusercontent.com
-140.82.114.10   codeload.github.com
-16.15.236.244   github-cloud.s3.amazonaws.com
-16.182.97.138   github-com.s3.amazonaws.com
-52.216.213.242  github-production-release-asset-2e65be.s3.amazonaws.com
-16.15.183.116   github-production-user-asset-6210df.s3.amazonaws.com
-16.182.97.138   github-production-repository-file-5c1aeb.s3.amazonaws.com
-185.199.108.153 githubstatus.com
-140.82.113.18   github.community
-185.199.108.133 media.githubusercontent.com
-185.199.109.133 objects.githubusercontent.com
-185.199.109.133 raw.github.com
-4.249.131.160   copilot-proxy.githubusercontent.com
+185.199.108.133 avatars4.githubusercontent.com
+185.199.111.133 avatars3.githubusercontent.com
+185.199.110.133 avatars2.githubusercontent.com
+185.199.111.133 avatars1.githubusercontent.com
+185.199.111.133 avatars0.githubusercontent.com
+185.199.110.133 avatars.githubusercontent.com
+140.82.113.10   codeload.github.com
+16.15.159.162   github-cloud.s3.amazonaws.com
+16.15.159.162   github-com.s3.amazonaws.com
+16.15.159.162   github-production-release-asset-2e65be.s3.amazonaws.com
+16.15.159.162   github-production-user-asset-6210df.s3.amazonaws.com
+16.15.159.162   github-production-repository-file-5c1aeb.s3.amazonaws.com
+185.199.109.153 githubstatus.com
+140.82.114.18   github.community
+185.199.110.133 media.githubusercontent.com
+185.199.111.133 objects.githubusercontent.com
+185.199.108.133 raw.github.com
+20.85.130.105   copilot-proxy.githubusercontent.com
 # GitHub Hosts End
 # Docker Hosts Start
 172.64.144.69   hub.docker.com
-140.82.113.33   ghcr.io
+140.82.113.34   ghcr.io
 142.250.107.82  gcr.io
 74.125.195.82   k8s.gcr.io
 52.6.153.83     quay.io
 # Docker Hosts End
 # TMM Hosts Start
-54.192.100.106  themoviedb.org
-54.192.100.126  www.themoviedb.org
-13.227.47.51    api.themoviedb.org
-13.227.47.77    tmdb.org
-54.192.100.57   api.tmdb.org
+54.192.100.32   themoviedb.org
+54.192.100.22   www.themoviedb.org
+54.192.100.114  api.themoviedb.org
+13.227.47.93    tmdb.org
+54.192.100.75   api.tmdb.org
 185.93.1.245    image.tmdb.org
 # TMM Hosts End
 # ING Hosts End
